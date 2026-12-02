@@ -100,7 +100,7 @@
       {
         "id": "V1",
         "nome": "Numeri nella fonte",
-        "esito": "ok"
+        "esito": "violazione"
       },
       {
         "id": "V2",
@@ -115,7 +115,7 @@
       {
         "id": "V6",
         "nome": "Numeri detti e numeri a schermo",
-        "esito": "ok"
+        "esito": "avviso"
       },
       {
         "id": "V7",
