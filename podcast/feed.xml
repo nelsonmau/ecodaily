@@ -16,6 +16,18 @@
     <itunes:owner><itunes:name>Andrea Nelson Mauro</itunes:name><itunes:email>nelson@ondata.it</itunes:email></itunes:owner>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <item>
+      <title>Manovra economica, Codice tributario, occupazione Istat e tendenze sociali Censis</title>
+      <description>Le notizie economiche del giorno. Temi: Manovra economica e Codice tributario; Mercato del lavoro e vendite al dettaglio in Italia; Rapporto Censis sulla situazione sociale ed economica; Sentenze giuridiche in materia tributaria e del lavoro; Tecnologia e mercati finanziari. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-04/</description>
+      <itunes:summary>Le notizie economiche del giorno. Temi: Manovra economica e Codice tributario; Mercato del lavoro e vendite al dettaglio in Italia; Rapporto Censis sulla situazione sociale ed economica; Sentenze giuridiche in materia tributaria e del lavoro; Tecnologia e mercati finanziari. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-04/</itunes:summary>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-04/</link>
+      <guid isPermaLink="false">ecodaily-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
+      <enclosure url="https://nelsonmau.github.io/ecodaily/podcast/2026-12-04.mp3" length="6016147" type="audio/mpeg"/>
+      <itunes:duration>00:06:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Manovra, codice tributario, inflazione e tensioni Ue sui dati digitali e cloud</title>
       <description>Le notizie economiche del giorno. Temi: Politica e governance europea; Economia, inflazione e conti pubblici; Riforme e manovra fiscale; Industria e mercati. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-03/</description>
       <itunes:summary>Le notizie economiche del giorno. Temi: Politica e governance europea; Economia, inflazione e conti pubblici; Riforme e manovra fiscale; Industria e mercati. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-03/</itunes:summary>
