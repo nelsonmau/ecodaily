@@ -6,6 +6,41 @@
     <description>Le notizie economiche del giorno, scritte con l'intelligenza artificiale a partire da articoli di altre testate.</description>
     <language>it</language>
     <item>
+      <title>Politica monetaria e finanza globale</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-10/politica-monetaria-e-finanza-globale/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-10/politica-monetaria-e-finanza-globale/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+      <description>La Federal Reserve ha alzato di nuovo i tassi di interesse e fornito indicazioni restrittive sulle decisioni future, disattendendo le richieste della presidenza statunitense per un taglio del costo del denaro, come riporta Financial Times.</description>
+    </item>
+    <item>
+      <title>Sviluppi politici in Francia e Slovenia</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-10/sviluppi-politici-in-francia-e-slovenia/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-10/sviluppi-politici-in-francia-e-slovenia/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+      <description>In Francia, il primo ministro Sébastien Lecornu ha attivato l'articolo 49.3 della Costituzione per approvare la sezione previdenziale della manovra di bilancio 2027 senza voto parlamentare, esponendosi al rischio di mozioni di sfiducia presentate dalle opposizioni con il ruolo decisivo del partito…</description>
+    </item>
+    <item>
+      <title>Banche e finanza in Italia</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-10/banche-e-finanza-in-italia/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-10/banche-e-finanza-in-italia/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Intesa Sanpaolo ha aumentato di 30 centesimi la componente in contanti dell'offerta su Monte dei Paschi di Siena, portandola a 1,55 euro per azione e subordinandola al raggiungimento del 90% del capitale sociale, rifinitura definita finale da Wall Street Italia.</description>
+    </item>
+    <item>
+      <title>Manovra, norme e dati macroeconomici</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-10/manovra-norme-e-dati-macroeconomici/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-10/manovra-norme-e-dati-macroeconomici/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Il governo italiano deve ridiscutere in commissione Bilancio i dati della manovra finanziaria per l'eliminazione dello spalmacrediti legato al Superbonus, si legge su Il Sole 24 Ore.</description>
+    </item>
+    <item>
+      <title>Imprese, tecnologia e vertenze fiscali</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-10/imprese-tecnologia-e-vertenze-fiscali/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-10/imprese-tecnologia-e-vertenze-fiscali/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Gucci ha accantonato 76 milioni di euro a fronte di contestazioni dell'Agenzia delle Entrate per circa 80 milioni legate ai prezzi di trasferimento, riporta Domani.</description>
+    </item>
+    <item>
       <title>Dazi e regolamentazione tecnologica nell'Unione Europea</title>
       <link>https://nelsonmau.github.io/ecodaily/news/2026-12-09/dazi-e-regolamentazione-tecnologica-nell-unione-europea/</link>
       <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-09/dazi-e-regolamentazione-tecnologica-nell-unione-europea/</guid>
@@ -424,27 +459,6 @@
       <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-26/fisco-ed-evasione-in-europa-e-italia/</guid>
       <pubDate>Thu, 26 Nov 2026 07:00:00 GMT</pubDate>
       <description>Le tasse non riscosse nell'Unione europea ammontano a circa 200 miliardi di euro l'anno, pari all'1% del Pil comunitario, trainate principalmente dai 125 miliardi di mancato gettito Iva secondo il report della Commissione europea citato da Il Sole 24 Ore.</description>
-    </item>
-    <item>
-      <title>Commercio internazionale e dazi</title>
-      <link>https://nelsonmau.github.io/ecodaily/news/2026-11-25/commercio-internazionale-e-dazi/</link>
-      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-25/commercio-internazionale-e-dazi/</guid>
-      <pubDate>Wed, 25 Nov 2026 07:00:00 GMT</pubDate>
-      <description>Gli Stati Uniti si preparano ad annunciare questa settimana nuovi dazi verso la Cina e l'Unione Europea, riaccendendo le tensioni commerciali secondo Milano Finanza.</description>
-    </item>
-    <item>
-      <title>Finanze pubbliche europee e manovra italiana</title>
-      <link>https://nelsonmau.github.io/ecodaily/news/2026-11-25/finanze-pubbliche-europee-e-manovra-italiana/</link>
-      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-25/finanze-pubbliche-europee-e-manovra-italiana/</guid>
-      <pubDate>Wed, 25 Nov 2026 07:00:00 GMT</pubDate>
-      <description>La Commissione europea ha espresso parere favorevole sul Documento programmatico di bilancio dell'Italia per il 2027, confermando la possibilità di uscire in primavera dalla procedura per deficit eccessivo, a patto che il disavanzo 2026 resti sotto il 3% del PIL e le stime future confermino il…</description>
-    </item>
-    <item>
-      <title>Imprese, telecomunicazioni e contratti internazionali</title>
-      <link>https://nelsonmau.github.io/ecodaily/news/2026-11-25/imprese-telecomunicazioni-e-contratti-internazionali/</link>
-      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-25/imprese-telecomunicazioni-e-contratti-internazionali/</guid>
-      <pubDate>Wed, 25 Nov 2026 07:00:00 GMT</pubDate>
-      <description>Nel settore industriale e delle telecomunicazioni, il Parlamento europeo ha dato il via libera a semplificazioni normative per le imprese a media capitalizzazione fino a mille dipendenti e 200 milioni di fatturato, riferisce Il Sole 24 Ore.</description>
     </item>
   </channel>
 </rss>
