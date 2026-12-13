@@ -6,6 +6,41 @@
     <description>Le notizie economiche del giorno, scritte con l'intelligenza artificiale a partire da articoli di altre testate.</description>
     <language>it</language>
     <item>
+      <title>Politica monetaria ed economia Usa</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-13/politica-monetaria-ed-economia-usa/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-13/politica-monetaria-ed-economia-usa/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description>La Federal Reserve ha deliberato un aumento dei tassi di interesse di riferimento di 0,25 punti percentuali, collocandoli nella forbice tra il 4% e il 4,25%, come riporta Il Post.</description>
+    </item>
+    <item>
+      <title>Manovra di bilancio e fisco in Italia</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-13/manovra-di-bilancio-e-fisco-in-italia/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-13/manovra-di-bilancio-e-fisco-in-italia/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Sul fronte della legge di bilancio, il governo ha formalizzato la cancellazione del meccanismo di spalmacrediti per i 20,5 miliardi di euro legati al Superbonus maturati dagli istituti bancari, secondo Il Post.</description>
+    </item>
+    <item>
+      <title>Politiche Ue e relazioni commerciali</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-13/politiche-ue-e-relazioni-commerciali/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-13/politiche-ue-e-relazioni-commerciali/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description>L'Italia ha bloccato l'intesa europea sulla revisione del sistema di scambio delle quote di emissione Ets per i gas serra, coinvolgendo nel veto Romania e Grecia, scrive La Stampa.</description>
+    </item>
+    <item>
+      <title>Industria italiana e attività produttiva</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-13/industria-italiana-e-attivita-produttiva/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-13/industria-italiana-e-attivita-produttiva/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description>A ottobre l'indice della produzione industriale in Italia ha registrato un progresso congiunturale dello 0,2%, evidenziando tuttavia una contrazione dell'1,9% su base annua al lordo degli effetti di calendario, rileva La Stampa.</description>
+    </item>
+    <item>
+      <title>Diplomazia internazionale sul conflitto ucraino</title>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-13/diplomazia-internazionale-sul-conflitto-ucraino/</link>
+      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-13/diplomazia-internazionale-sul-conflitto-ucraino/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Il presidente statunitense Donald Trump ha annunciato la partecipazione in videoconferenza di Vladimir Putin al prossimo vertice del G20 in Florida, dove la Russia sarà rappresentata in presenza dal ministro degli Esteri Sergei Lavrov mentre l'Ucraina non risulta invitata, scrive The Guardian.</description>
+    </item>
+    <item>
       <title>Sviluppi internazionali e tregua in Ucraina</title>
       <link>https://nelsonmau.github.io/ecodaily/news/2026-12-12/sviluppi-internazionali-e-tregua-in-ucraina/</link>
       <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-12-12/sviluppi-internazionali-e-tregua-in-ucraina/</guid>
@@ -438,34 +473,6 @@
       <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-29/recessione-in-francia-e-difficolta-economiche-in-finlandia/</guid>
       <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
       <description>L'economia della Francia è entrata in recessione tecnica a seguito di tre trimestri consecutivi di contrazione del PIL (-0,2% nel primo, -0,02% nel secondo e -0,2% nel terzo), rendendo improbabile la stima di crescita annuale dello 0,5%, come spiega Il Post.</description>
-    </item>
-    <item>
-      <title>Politiche dell'Unione Europea e dossier ucraino</title>
-      <link>https://nelsonmau.github.io/ecodaily/news/2026-11-28/politiche-dell-unione-europea-e-dossier-ucraino/</link>
-      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-28/politiche-dell-unione-europea-e-dossier-ucraino/</guid>
-      <pubDate>Sat, 28 Nov 2026 07:00:00 GMT</pubDate>
-      <description>La Commissione Europea ha respinto la proposta di dazi al 15% presentata dall'amministrazione statunitense, rifiutando l'accusa di alimentare una sovraccapacità industriale strutturale come riporta Politico Europe.</description>
-    </item>
-    <item>
-      <title>Fisco e misure sulle pensioni in Italia</title>
-      <link>https://nelsonmau.github.io/ecodaily/news/2026-11-28/fisco-e-misure-sulle-pensioni-in-italia/</link>
-      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-28/fisco-e-misure-sulle-pensioni-in-italia/</guid>
-      <pubDate>Sat, 28 Nov 2026 07:00:00 GMT</pubDate>
-      <description>Il governo italiano ha stralciato la norma sullo spalma-Superbonus, che prevedeva la rateizzazione in dieci anni dei 20 miliardi di euro di crediti fiscali in scadenza nel 2027, come ricostruisce Il Foglio.</description>
-    </item>
-    <item>
-      <title>Investimenti industriali e mercati finanziari</title>
-      <link>https://nelsonmau.github.io/ecodaily/news/2026-11-28/investimenti-industriali-e-mercati-finanziari/</link>
-      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-28/investimenti-industriali-e-mercati-finanziari/</guid>
-      <pubDate>Sat, 28 Nov 2026 07:00:00 GMT</pubDate>
-      <description>Per il rilancio dell'ex Ilva, il gruppo Jindal ha presentato un piano da 7,5 miliardi di euro di investimenti complessivi per 4.500 occupati a regime e la realizzazione di un secondo forno elettrico a Taranto, scrive Corriere della Sera.</description>
-    </item>
-    <item>
-      <title>Governance bancaria globale e grandi gruppi</title>
-      <link>https://nelsonmau.github.io/ecodaily/news/2026-11-28/governance-bancaria-globale-e-grandi-gruppi/</link>
-      <guid isPermaLink="true">https://nelsonmau.github.io/ecodaily/news/2026-11-28/governance-bancaria-globale-e-grandi-gruppi/</guid>
-      <pubDate>Sat, 28 Nov 2026 07:00:00 GMT</pubDate>
-      <description>La Casa Bianca mira a esercitare influenza sulla nomina della nuova guida della Banca dei Regolamenti Internazionali a seguito della partenza di Pablo Hernández de Cos, destinato alla presidenza della BCE, riferisce Corriere della Sera.</description>
     </item>
   </channel>
 </rss>
