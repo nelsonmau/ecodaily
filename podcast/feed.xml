@@ -16,6 +16,18 @@
     <itunes:owner><itunes:name>Andrea Nelson Mauro</itunes:name><itunes:email>nelson@ondata.it</itunes:email></itunes:owner>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <item>
+      <title>Manovra, debito pubblico, pensioni, stop al gas russo e mercato carbonio</title>
+      <description>Le notizie economiche del giorno. Temi: Manovra e fisco in Italia; Finanze pubbliche ed economia italiana; Politiche energetiche e ambientali dell'UE; Commercio internazionale e diplomazia USA. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-15/</description>
+      <itunes:summary>Le notizie economiche del giorno. Temi: Manovra e fisco in Italia; Finanze pubbliche ed economia italiana; Politiche energetiche e ambientali dell'UE; Commercio internazionale e diplomazia USA. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-15/</itunes:summary>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-15/</link>
+      <guid isPermaLink="false">ecodaily-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <enclosure url="https://nelsonmau.github.io/ecodaily/podcast/2026-12-15.mp3" length="5486175" type="audio/mpeg"/>
+      <itunes:duration>00:05:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Settimanale: Manovra, tensioni geopolitiche, politiche monetarie, difesa e industria automobilistica</title>
       <description>Il ricapitolo della settimana (dal 2026-12-08 al 2026-12-14). Temi: Manovra economica e misure fiscali; Politiche monetarie e mercati finanziari; Commercio internazionale e relazioni Ue-Cina; Settore dell'auto e produzione industriale; Sicurezza e industria dello spazio. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-14-settimanale/</description>
       <itunes:summary>Il ricapitolo della settimana (dal 2026-12-08 al 2026-12-14). Temi: Manovra economica e misure fiscali; Politiche monetarie e mercati finanziari; Commercio internazionale e relazioni Ue-Cina; Settore dell'auto e produzione industriale; Sicurezza e industria dello spazio. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-14-settimanale/</itunes:summary>
