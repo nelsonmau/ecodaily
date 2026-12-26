@@ -16,6 +16,18 @@
     <itunes:owner><itunes:name>Andrea Nelson Mauro</itunes:name><itunes:email>nelson@ondata.it</itunes:email></itunes:owner>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <item>
+      <title>Export chip Usa, manovra approvata alla Camera, sicurezza informatica e tregua ucraina</title>
+      <description>Le notizie economiche del giorno. Temi: Controlli sulle esportazioni di tecnologia e intelligenza artificiale; Approvazione della manovra di bilancio in Italia; Direttive sulla sicurezza informatica; Tregua tra Russia e Ucraina. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-26/</description>
+      <itunes:summary>Le notizie economiche del giorno. Temi: Controlli sulle esportazioni di tecnologia e intelligenza artificiale; Approvazione della manovra di bilancio in Italia; Direttive sulla sicurezza informatica; Tregua tra Russia e Ucraina. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-26/</itunes:summary>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-26/</link>
+      <guid isPermaLink="false">ecodaily-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+      <enclosure url="https://nelsonmau.github.io/ecodaily/podcast/2026-12-26.mp3" length="4250687" type="audio/mpeg"/>
+      <itunes:duration>00:04:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Manovra al Senato, dati Istat su industria e tensioni geopolitiche sui chip</title>
       <description>Le notizie economiche del giorno. Temi: Manovra e Finanza Pubblica; Economia e Industria; Crisi Ambientali e Infrastrutture; Tecnologia e Sicurezza Informatica. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-25/</description>
       <itunes:summary>Le notizie economiche del giorno. Temi: Manovra e Finanza Pubblica; Economia e Industria; Crisi Ambientali e Infrastrutture; Tecnologia e Sicurezza Informatica. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-25/</itunes:summary>
