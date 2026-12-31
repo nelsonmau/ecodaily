@@ -16,6 +16,18 @@
     <itunes:owner><itunes:name>Andrea Nelson Mauro</itunes:name><itunes:email>nelson@ondata.it</itunes:email></itunes:owner>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <item>
+      <title>Manovra 2027, salvataggio Usa per Marelli e BTP del Tesoro</title>
+      <description>Le notizie economiche del giorno. Temi: Manovra e misure fiscali; Crisi e ristrutturazioni aziendali; Mercati finanziari e debito pubblico; Energia e tariffe; Scenario internazionale e conflitti. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-31/</description>
+      <itunes:summary>Le notizie economiche del giorno. Temi: Manovra e misure fiscali; Crisi e ristrutturazioni aziendali; Mercati finanziari e debito pubblico; Energia e tariffe; Scenario internazionale e conflitti. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-31/</itunes:summary>
+      <link>https://nelsonmau.github.io/ecodaily/news/2026-12-31/</link>
+      <guid isPermaLink="false">ecodaily-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
+      <enclosure url="https://nelsonmau.github.io/ecodaily/podcast/2026-12-31.mp3" length="5751161" type="audio/mpeg"/>
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Tregua commerciale Usa-Cina, saldo finale del Pnrr e novità fiscali italiane</title>
       <description>Le notizie economiche del giorno. Temi: Relazioni commerciali Usa-Cina e contesa sui semiconduttori; Erogazione finale del Pnrr e proroghe amministrative; Novità su fisco, welfare e incentivi alle imprese. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-30/</description>
       <itunes:summary>Le notizie economiche del giorno. Temi: Relazioni commerciali Usa-Cina e contesa sui semiconduttori; Erogazione finale del Pnrr e proroghe amministrative; Novità su fisco, welfare e incentivi alle imprese. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2026-12-30/</itunes:summary>
