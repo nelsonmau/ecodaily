@@ -16,6 +16,18 @@
     <itunes:owner><itunes:name>Andrea Nelson Mauro</itunes:name><itunes:email>nelson@ondata.it</itunes:email></itunes:owner>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <item>
+      <title>Dazi Usa sul commercio, Manovra al Senato e mercato del lavoro italiano</title>
+      <description>Le notizie economiche del giorno. Temi: Dazi e commercio internazionale; Politica economica e lavoro in Italia; Guerra in Ucraina e questioni energetiche. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2027-01-02/</description>
+      <itunes:summary>Le notizie economiche del giorno. Temi: Dazi e commercio internazionale; Politica economica e lavoro in Italia; Guerra in Ucraina e questioni energetiche. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2027-01-02/</itunes:summary>
+      <link>https://nelsonmau.github.io/ecodaily/news/2027-01-02/</link>
+      <guid isPermaLink="false">ecodaily-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 GMT</pubDate>
+      <enclosure url="https://nelsonmau.github.io/ecodaily/podcast/2027-01-02.mp3" length="3544336" type="audio/mpeg"/>
+      <itunes:duration>00:03:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Legge di bilancio 2027, rincari pedaggi autostradali e risultati di Piazza Affari</title>
       <description>Le notizie economiche del giorno. Temi: Legge di Bilancio 2027 e misure fiscali; Aumenti dei pedaggi e infrastrutture; Andamento dei mercati finanziari. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2027-01-01/</description>
       <itunes:summary>Le notizie economiche del giorno. Temi: Legge di Bilancio 2027 e misure fiscali; Aumenti dei pedaggi e infrastrutture; Andamento dei mercati finanziari. Voce sintetica generata con l'intelligenza artificiale, testi scritti con l'intelligenza artificiale a partire da articoli di altre testate. Testo e fonti: https://nelsonmau.github.io/ecodaily/2027-01-01/</itunes:summary>
